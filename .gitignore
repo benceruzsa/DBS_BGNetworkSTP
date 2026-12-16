@@ -1,0 +1,16 @@
+# simulation outputs and ANNarchy builds
+*.pickle
+*.npz
+annarchy*/
+current/
+bgnet_runs/
+final_results/
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv*/
+# OS
+.DS_Store
+Thumbs.db

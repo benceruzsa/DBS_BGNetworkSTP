@@ -1,0 +1,10 @@
+# Python 3.9, Linux or macOS
+ANNarchy==4.7.3
+setuptools==69.5.1      # ANNarchy 4.7 needs pkg_resources
+numpy==1.24.4
+pandas==1.5.3           # DataFrame.append (removed in pandas 2.0)
+scipy==1.10.1           # integrate.simps (removed in SciPy 1.14)
+matplotlib==3.7.5
+fooof                   # imported by the original scripts
+neurodsp                # imported by the original scripts
+ipykernel               # to run analysis/Analysis.ipynb
