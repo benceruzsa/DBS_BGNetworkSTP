@@ -24,7 +24,7 @@ PW="${PW:-0.5}"                                                                 
 T_SET="${T_SET:-200}"; T_UNSET="${T_UNSET:-200}"
 declare -A TDIR=([biph]=biphasic [sin]=sinusoidal [sinoff]=sinusoidal_onoff [mono]=monophasic)  # típus -> mappanév
 
-source "$HOME/venv_bgnet/bin/activate"
+source "${VENV:-$HOME/venv_bgnet}/bin/activate"                                         # a Python-környezet (a config.sh állítja be)
 export PYTHONHASHSEED=0                                                                  # így az ANNarchy nem fordít újra minden futásnál
 W="$R/_work/$TAG"; L="$R/logs/$TAG"                                                      # munkamappa, naplómappa
 mkdir -p "$W" "$L/runs"

@@ -6,7 +6,7 @@
 set -u
 RUN_DIR="${1:?usage: run_iso_energy.sh <run_dir>}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
-R="$(dirname "$(cd "$RUN_DIR" && pwd)")/final_results"
+R="${OUT_ROOT:-$(dirname "$(cd "$RUN_DIR" && pwd)")/final_results}"                         # eredmények (a config.sh állítja be)
 TAG=nov25_iso
 SIN_AMPS="100 200 300 500 1000 2000 3000 5000 10000 20000 30000 50000 100000"   # [pA]
 FREQS="60 130"                                                                  # [Hz]
