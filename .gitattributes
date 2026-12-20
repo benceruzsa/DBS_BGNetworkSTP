@@ -1,0 +1,7 @@
+# a shell-szkriptek Windowson klónozva is LF sorvéget kapjanak (különben a bash nem futtatja őket)
+*.sh text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.pdf binary
