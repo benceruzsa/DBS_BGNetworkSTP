@@ -4,7 +4,8 @@ Code and thesis of the BSc thesis **"Neuromodulation approaches and closed-loop 
 (*Neuromodulációs eljárások vizsgálata és tervezése motoros neurológiai kórképekben*).
 
 - **Author:** Bence Ruzsa – Biomechatronics Engineering BSc, Budapest University of Technology and Economics (BME GPK, MOGI)
-- **Supervisors:** Alberto Antonietti (Politecnico di Milano), Annamária Décsei-Paróczi (BME MOGI)
+- **Supervisor:** Alberto Antonietti (Politecnico di Milano)
+- **Thesis supervisor:** Annamária Décsei-Paróczi (BME MOGI)
 - **Year:** 2026
 - **Thesis PDF:** [`thesis/Ruzsa_Bence_BSc_thesis_2026.pdf`](thesis/Ruzsa_Bence_BSc_thesis_2026.pdf)
 
@@ -114,7 +115,7 @@ One simulation (6.5 s of network activity, 13 818 neurons, RK4 with 0.04 ms step
 | 2. Current-based DBS | 416 | ~5 h | ~1.5 h |
 | 3. Analysis | – | ~40 min | ~15 min |
 
-The thesis used a 16-core Ubuntu 22.04 virtual machine. The output takes roughly 5 GB.
+The thesis used a 16-core Ubuntu 22.04 virtual machine. The output takes roughly 5 GB (each axonal DBS run also saves its network connectivity, ~20 MB).
 
 ---
 
@@ -198,4 +199,4 @@ https://doi.org/10.1371/journal.pcbi.1013280
 ## License
 
 - The code is released under the [MIT License](LICENSE). The scripts in `simulation/original_model/` and the parts of the model taken from the original repository remain subject to the terms of the [original repository](https://github.com/MahboubehAhmadipour/BGNetwork_STP_DBS).
-- The thesis PDF in `thesis/` is © 2026 Bence Ruzsa, BME GPK, all rights reserved; it is shared here for reading only.
+- The thesis PDF in `thesis/` is © 2026 Bence Ruzsa, BME GPK, all rights reserved (the author and the supervisors exercise copyright independently); it is shared here for reading only.
